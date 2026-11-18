@@ -118,3 +118,7 @@ Chaque caractère représente une case :
 | `\|` | Portail |
 
 Il suffit donc de mettre le caractère souhaité où l'on veut, en pensant à mettre les configurations des portails, interrupteurs, téléporteurs, clés et coffres en haut du fichier, dans le bon format.
+
+## Crédits
+
+Les graphismes proviennent du *Top Down Adventure Pack* créé par **o_lobster** : <https://o-lobster.itch.io/>. Ils se trouvent dans `assets/Top_Down_Adventure_Pack_v.1.0/`.
